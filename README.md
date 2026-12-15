@@ -1,10 +1,12 @@
 # Tiny Compiler IDE
 
-A desktop IDE for writing Tiny programs and exploring the real compiler pipeline. The PySide6 interface has a highlighted editor with line numbers, individual stage inspectors, eight selectors on the right, and a terminal that remains visible as you explore.
+Write a Tiny program, run it, and inspect what the compiler produces along the way. The PySide6 desktop app links the editor and terminal to eight stage views, from tokens and the syntax tree through intermediate code, generated instructions, and VM execution.
 
-The sidebar also includes a live pipeline diagram, IR control-flow graph, recorded VM trace, searchable Program Library and conservative Complexity Analysis. The original eight compiler stages retain their positions. See the [user guide](docs/USER_GUIDE.md) for the full workflow.
+[Launch on Windows](#install-and-launch-on-windows) · [Try a sample](#tiny-example) · [Inspect compiler stages](#inspectable-stages) · [Read the user guide](docs/USER_GUIDE.md)
 
-![Actual Windows IDE showing the AST](screenshots/02_ast.png)
+![Tiny Compiler IDE displaying the syntax tree beside the source editor and terminal](screenshots/02_ast.png)
+
+Open the Program Library to try a working example, then change one line and watch the stage views update. The control-flow graph shows where execution can branch, and the recorded VM trace lets you step through what actually ran.
 
 ## Install and launch on Windows
 
